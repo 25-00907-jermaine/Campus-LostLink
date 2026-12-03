@@ -146,7 +146,8 @@
 <h2 id="-uml-diagram">📐 UML Diagram</h2>
 
 <div align="center">
-  <img src="docs/uml-diagram.png" alt="Campus LostLink UML Class Diagram" width="800" />
+  <img src="<img width="3092" height="3782" alt="image" src="https://github.com/user-attachments/assets/332132bb-c07a-438e-95f1-0603e1e37d47" />
+" alt="Campus LostLink UML Class Diagram" width="800" />
   <p><em>Figure 1: Campus LostLink UML Class Diagram</em></p>
 </div>
 
