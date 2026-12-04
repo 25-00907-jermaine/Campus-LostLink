@@ -292,7 +292,7 @@ Campus_LostLink/
       </tr>
       <tr>
         <td><strong>Jethro Isidore R. Vereña</strong></td>
-        <td><em>HTML Developer/UI Structure Designer</em></td>
+        <td><em>HTML Developer/UI Developer</em></td>
         <td><a href="https://github.com/jetro18">@jethro18</a></td>
       </tr>
     </tbody>
