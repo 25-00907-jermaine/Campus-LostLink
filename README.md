@@ -282,39 +282,19 @@ Campus_LostLink/
 
     <tbody>
       <tr>
-        <td>
-          <strong>Arishcia Mae S. Ellamil</strong>
-        </td>
-        <td>
-          <em>Frontend Developer / JavaScript Developer</em>
-        </td>
-        <td>
-          <a href="https://github.com/aleina55">@aleina55</a>
-        </td>
+        <td><strong>Arishcia Mae S. Ellamil</strong></td>
+        <td><em>Frontend Developer/JavaScript Developer</em></td>
+        <td><a href="https://github.com/aleina55">@aleina55</a></td>
       </tr>
-
       <tr>
-        <td>
-          <strong>Jermaine Encinares</strong>
-        </td>
-        <td>
-          <em>Project Lead / Backend Developer</em>
-        </td>
-        <td>
-          <a href="https://github.com/25-00907-jermaine">@25-00907-jermaine</a>
-        </td>
+        <td><strong>Jermaine Encinares</strong></td>
+        <td><em>Project Lead/Backend Developer</em></td>
+        <td><a href="https://github.com/25-00907-jermaine">@25-00907-jermaine</a></td>
       </tr>
-
       <tr>
-        <td>
-          <strong>Jethro Isidore R. Vereña</strong>
-        </td>
-        <td>
-          <em>HTML Developer / UI Developer</em>
-        </td>
-        <td>
-          <a href="https://github.com/jetro18">@jethro18</a>
-        </td>
+        <td><strong>Jethro Isidore R. Vereña</strong></td>
+        <td><em>HTML Developer/UI Developer</em></td>
+        <td><a href="https://github.com/jetro18">@jethro18</a></td>
       </tr>
     </tbody>
   </table>
