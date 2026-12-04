@@ -271,15 +271,14 @@ Campus_LostLink/
 <h2 id="-team-members">👥 Team Members</h2>
 
 <div align="center">
-  <table width="100%">
+  <table>
     <thead>
       <tr>
-        <th align="left" width="35%">Member</th>
-        <th align="left" width="45%">Role</th>
+        <th align="left" width="20%">Member</th>
+        <th align="left" width="20%">Role</th>
         <th align="left" width="20%">GitHub</th>
       </tr>
     </thead>
-
     <tbody>
       <tr>
         <td><strong>Arishcia Mae S. Ellamil</strong></td>
