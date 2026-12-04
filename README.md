@@ -49,18 +49,18 @@
 <h2 id="-users-can">✨ Users Can</h2>
 
 <ul>
-  <li>📢 <strong>Report a Lost Item</strong> — Post details about a misplaced item directly to the campus noticeboard.</li>
-  <li>🙌 <strong>Report a Found Item</strong> — List an item found around campus so its rightful owner can identify and recover it.</li>
-  <li>📝 <strong>Add Complete Item Information</strong> — Include the item name, category (<em>Personal items, Electronics, School essentials, Clothing, Other</em>), location, date lost/found (validated against <code>Asia/Manila</code> time so future dates are rejected), description, and handover/contact instructions.</li>
-  <li>👤 <strong>See Who Posted Each Report</strong> — Every report requires the reporter's name in the <strong>Your name</strong> field and clearly displays <code>Posted by: [Name]</code> on report cards and in the report details modal.</li>
-  <li>📸 <strong>Upload and Inspect Item Photos</strong> — Attach an optional JPG, PNG, or WebP photo (up to 5 MB) stored on the server, and click any uploaded image on a card or in report details to open a <strong>full-size image viewer (lightbox)</strong> without cropping.</li>
-  <li>📊 <strong>View Live Report Counters</strong> — See real-time <strong>Total Reports</strong>, <strong>Lost Reports</strong>, and <strong>Found Reports</strong> statistics calculated directly from the database on both the homepage and the noticeboard.</li>
-  <li>🗂️ <strong>Browse Four Organized Sections</strong> — Switch cleanly between <strong>All items</strong> (active Lost and Found reports), <strong>Lost</strong> (active Lost only), <strong>Found</strong> (active Found only), and <strong>Returned / Claimed</strong> (completed reports).</li>
-  <li>🔎 <strong>Search, Filter, and Sort Reports</strong> — Search within the selected section by item name, location, description, category, or reporter's name, filter by category, and sort by newest or oldest.</li>
-  <li>🔗 <strong>View Possible Connections</strong> — Automatically see suggested opposite-type open reports in the same category when viewing an active report's details.</li>
-  <li>✅ <strong>Mark a Lost Item as Returned</strong> — Report owners can mark their active Lost report as <strong>Returned</strong> (moving it to <em>Returned / Claimed</em>).</li>
-  <li>🏷️ <strong>Mark a Found Item as Claimed</strong> — Report owners can mark their active Found report as <strong>Claimed</strong> (moving it to <em>Returned / Claimed</em>).</li>
-  <li>🔄 <strong>Reopen, Edit, or Delete Own Reports</strong> — Report owners can reopen completed reports back to active listings, edit details/photos, or delete their own reports. Management actions are automatically restricted to the original submitting browser using silent per-report SHA-256 ownership keys verified by the backend.</li>
+  <li><strong>Report a Lost Item</strong> — Post details about a misplaced item directly to the campus noticeboard.</li>
+  <li></li><strong>Report a Found Item</strong> — List an item found around campus so its rightful owner can identify and recover it.</li>
+  <li><strong>Add Complete Item Information</strong> — Include the item name, category (<em>Personal items, Electronics, School essentials, Clothing, Other</em>), location, date lost/found (validated against <code>Asia/Manila</code> time so future dates are rejected), description, and handover/contact instructions.</li>
+  <li><strong>See Who Posted Each Report</strong> — Every report requires the reporter's name in the <strong>Your name</strong> field and clearly displays <code>Posted by: [Name]</code> on report cards and in the report details modal.</li>
+  <li><strong>Upload and Inspect Item Photos</strong> — Attach an optional JPG, PNG, or WebP photo (up to 5 MB) stored on the server, and click any uploaded image on a card or in report details to open a <strong>full-size image viewer (lightbox)</strong> without cropping.</li>
+  <li><strong>View Live Report Counters</strong> — See real-time <strong>Total Reports</strong>, <strong>Lost Reports</strong>, and <strong>Found Reports</strong> statistics calculated directly from the database on both the homepage and the noticeboard.</li>
+  <li><strong>Browse Four Organized Sections</strong> — Switch cleanly between <strong>All items</strong> (active Lost and Found reports), <strong>Lost</strong> (active Lost only), <strong>Found</strong> (active Found only), and <strong>Returned / Claimed</strong> (completed reports).</li>
+  <li><strong>Search, Filter, and Sort Reports</strong> — Search within the selected section by item name, location, description, category, or reporter's name, filter by category, and sort by newest or oldest.</li>
+  <li><strong>View Possible Connections</strong> — Automatically see suggested opposite-type open reports in the same category when viewing an active report's details.</li>
+  <li><strong>Mark a Lost Item as Returned</strong> — Report owners can mark their active Lost report as <strong>Returned</strong> (moving it to <em>Returned / Claimed</em>).</li>
+  <li><strong>Mark a Found Item as Claimed</strong> — Report owners can mark their active Found report as <strong>Claimed</strong> (moving it to <em>Returned / Claimed</em>).</li>
+  <li><strong>Reopen, Edit, or Delete Own Reports</strong> — Report owners can reopen completed reports back to active listings, edit details/photos, or delete their own reports. Management actions are automatically restricted to the original submitting browser using silent per-report SHA-256 ownership keys verified by the backend.</li>
 </ul>
 
 <hr />
@@ -81,7 +81,7 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>🔒 Encapsulation</strong></td>
+      <td><strong>Encapsulation</strong></td>
       <td>
         All report attributes are declared <code>private</code> so external code cannot directly alter or corrupt object state. Access goes through validated getters, setters, and domain methods—for example, <code>Item.setPostedBy()</code> trims whitespace, <code>Item.updateStatus()</code> validates values through <code>ReportStatus.fromString()</code>, and <code>ownerTokenHash</code> is hidden from JSON responses with <code>@JsonIgnore</code>. Internal helper logic such as photo magic-byte validation, SHA-256 key hashing, and status transition checks are kept <code>private</code> inside their respective services. In <code>script.js</code>, report data is normalized into structured report objects via <code>mapBackendItem()</code>, and local ownership keys are encapsulated behind dedicated helper functions (<code>getReportOwnerKey</code>, <code>saveReportOwnerKey</code>, <code>removeReportOwnerKey</code>).
       </td>
@@ -95,7 +95,7 @@
       </td>
     </tr>
     <tr>
-      <td><strong>🎭 Abstraction</strong></td>
+      <td><strong>Abstraction</strong></td>
       <td>
         Unnecessary implementation details are hidden behind clean contracts. <code>Item</code> is declared an <code>abstract class</code> with <code>public abstract String getType()</code>, preventing generic, untyped reports from being instantiated. <code>ItemService</code> is a Java <code>interface</code> defining high-level operations (<code>addItem</code>, <code>viewItems</code>, <code>searchItems</code>, <code>updateStatus</code>, <code>updateItem</code>, <code>deleteItem</code>, <code>verifyOwnership</code>) so <code>LostLinkController</code> does not need to know how hashing, status validation, or photo cleanup work internally. Likewise, <code>ItemRepository</code> abstracts away raw SQL/JDBC operations through Spring Data JPA, and <code>script.js</code> abstracts HTTP and DOM work behind focused functions like <code>loadBackendReports()</code> and <code>updateReportStatus()</code>.
       </td>
@@ -107,7 +107,7 @@
       </td>
     </tr>
     <tr>
-      <td><strong>🧬 Inheritance</strong></td>
+      <td><strong>Inheritance</strong></td>
       <td>
         Inheritance is implemented directly in the Java backend. Both <code>LostItem</code> and <code>FoundItem</code> use <code>extends Item</code> to inherit all shared attributes (<code>itemId</code>, <code>itemName</code>, <code>category</code>, <code>description</code>, <code>location</code>, <code>dateReported</code>, <code>status</code>, <code>imagePath</code>, <code>contact</code>, <code>postedBy</code>, <code>ownerTokenHash</code>) and shared methods without code duplication, calling <code>super(...)</code> in their constructors. JPA maps this hierarchy to the MySQL <code>items</code> table using Single-Table Inheritance (<code>@DiscriminatorValue("LOST")</code> and <code>@DiscriminatorValue("FOUND")</code>). Custom exceptions (<code>ResourceNotFoundException</code>, <code>ForbiddenOperationException</code>) extend <code>RuntimeException</code>, and <code>ItemRepository</code> extends <code>JpaRepository&lt;Item, Long&gt;</code>. <em>(Note: The frontend <code>script.js</code> uses plain normalized JS objects rather than ES6 class inheritance.)</em>
       </td>
@@ -121,7 +121,7 @@
       </td>
     </tr>
     <tr>
-      <td><strong>🔄 Polymorphism</strong></td>
+      <td><strong>Polymorphism</strong></td>
       <td>
         Both <strong>runtime polymorphism</strong> and <strong>compile-time polymorphism</strong> are implemented in the backend:
         <br /><br />
