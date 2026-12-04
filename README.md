@@ -274,8 +274,8 @@ Campus_LostLink/
   <table>
     <thead>
       <tr>
-        <th align="left" width="20%">Member</th>
-        <th align="left" width="20%">Role</th>
+        <th align="left" width="35%">Member</th>
+        <th align="left" width="35%">Role</th>
         <th align="left" width="20%">GitHub</th>
       </tr>
     </thead>
