@@ -281,19 +281,19 @@ Campus_LostLink/
     </thead>
     <tbody>
       <tr>
-        <td><strong>Jermaine Encinares</strong></td>
-        <td><em>[Add Role]</em></td>
-        <td><a href="https://github.com/username">@username</a></td>
-      </tr>
-      <tr>
-        <td><strong>Jethro R. Verena</strong></td>
-        <td><em>[Add Role]</em></td>
-        <td><a href="https://github.com/username">@username</a></td>
-      </tr>
-      <tr>
         <td><strong>Arishcia Mae S. Ellamil</strong></td>
-        <td><em>[Add Role]</em></td>
-        <td><a href="https://github.com/username">@username</a></td>
+        <td><em>Frontend Developer/JavaScript Developer</em></td>
+        <td><a href="(https://github.com/aleina55)">@username</a></td>
+      </tr>
+      <tr>
+        <td><strong>Jermaine Encinares</strong></td>
+        <td><em>Project Lead/Backend Developer</em></td>
+        <td><a href="(https://github.com/25-00907-jermaine)">@username</a></td>
+      </tr>
+      <tr>
+        <td><strong>Jethro Isidore R. Vereña</strong></td>
+        <td><em>HTML Developer/UI Structure Designer</em></td>
+        <td><a href="(https://github.com/jetro18)">@username</a></td>
       </tr>
     </tbody>
   </table>
@@ -304,7 +304,7 @@ Campus_LostLink/
 <h2 id="-acknowledgment">🙏 Acknowledgment</h2>
 
 <p>
-  We would like to express our sincere gratitude to our instructor, <strong>Ms. Fatima Marie P. Agdon</strong>, for her guidance, clear instructions, constructive feedback, and continuous support throughout the development of Campus LostLink in <strong>OOP 101</strong>. Her lessons helped us understand how to organize and apply Object-Oriented Programming principles in a real, working application.
+  We would like to express our sincere gratitude to our instructor, <strong>Ms. Fatima Marie P. Agdon</strong>, for her guidance, clear instructions, and continuous support throughout the development of Campus LostLink in <strong>OOP 101</strong>. Her lessons helped us understand how to organize and apply Object-Oriented Programming principles in a real, working application.
 </p>
 
 <p>
