@@ -50,7 +50,7 @@
 
 <ul>
   <li><strong>Report a Lost Item</strong> — Post details about a misplaced item directly to the campus noticeboard.</li>
-  <li></li><strong>Report a Found Item</strong> — List an item found around campus so its rightful owner can identify and recover it.</li>
+  <li><strong>Report a Found Item</strong> — List an item found around campus so its rightful owner can identify and recover it.</li>
   <li><strong>Add Complete Item Information</strong> — Include the item name, category (<em>Personal items, Electronics, School essentials, Clothing, Other</em>), location, date lost/found (validated against <code>Asia/Manila</code> time so future dates are rejected), description, and handover/contact instructions.</li>
   <li><strong>See Who Posted Each Report</strong> — Every report requires the reporter's name in the <strong>Your name</strong> field and clearly displays <code>Posted by: [Name]</code> on report cards and in the report details modal.</li>
   <li><strong>Upload and Inspect Item Photos</strong> — Attach an optional JPG, PNG, or WebP photo (up to 5 MB) stored on the server, and click any uploaded image on a card or in report details to open a <strong>full-size image viewer (lightbox)</strong> without cropping.</li>
